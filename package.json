@@ -1,0 +1,46 @@
+{
+  "name": "mimo-coding-agent",
+  "version": "0.1.0",
+  "description": "Plug Xiaomi MiMo V2.5 into Claude Code, Cursor, OpenClaw — universal OpenAI-compatible bridge with curated coding presets.",
+  "main": "src/proxy.js",
+  "type": "module",
+  "bin": {
+    "mimo": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/proxy.js",
+    "init": "node src/cli.js init",
+    "doctor": "node src/cli.js doctor",
+    "bench": "node src/bench.js",
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "xiaomi",
+    "mimo",
+    "claude-code",
+    "cursor",
+    "openclaw",
+    "openai-compatible",
+    "coding-agent",
+    "ai",
+    "llm"
+  ],
+  "author": "adrlpz <adrlpz.eth@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "express": "4.21.0",
+    "node-fetch": "3.3.2",
+    "dotenv": "16.4.5",
+    "commander": "12.1.0",
+    "inquirer": "10.2.2",
+    "chalk": "5.3.0",
+    "ora": "8.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adrlpz/mimo-coding-agent"
+  }
+}
